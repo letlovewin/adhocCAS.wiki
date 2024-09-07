@@ -23,3 +23,8 @@ To get the nth partial derivative of a function $f(x_1,x_2,...,x_n)$ at some poi
 ```python
 nthPartialDerivative(f,n,[p_1,p_2,...,p_k],i)
 ```
+### Rootfinding
+To find a root of a function given an initial guess $x_0$, with a maximum number of iterations,
+```python
+newtonRaphson(f,x_0,max_iter)
+```
